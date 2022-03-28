@@ -27,5 +27,5 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_fullscreen_navigation.jpg?raw=true" width="500" alt="Fullscreen Navigation schets van Justin">
 
-Na de ontwerpfase, zijn wij verder gegaan naar de [🔨 Bouwen](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/wiki/%F0%9F%94%A8-Bouwen).
+Na de ontwerpfase, zijn wij verder gegaan naar de [🔨 bouwfase](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/wiki/%F0%9F%94%A8-Bouwen).
 
