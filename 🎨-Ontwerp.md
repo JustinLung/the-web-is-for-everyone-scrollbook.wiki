@@ -19,8 +19,11 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 
 ## 👋 Wireflows/Schetsen
 
-### Side Scroller Schets van Justin
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_side_scroller.jpg?raw=true" width="400" alt="Side Scroller van Justin">
+### ⏭ Side Scroller Schets van Justin
 
-### Fullscreen navigation schets van Justin
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_fullscreen_navigation.jpg?raw=true" width="400" alt="Fullscreen Navigation schets van Justin"
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_side_scroller.jpg?raw=true" width="500" alt="Side Scroller van Justin">
+
+### 🎏 Fullscreen Navigation Schets van Justin
+
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_fullscreen_navigation.jpg?raw=true" width="500" alt="Fullscreen Navigation schets van Justin">
+
