@@ -17,3 +17,6 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 ## 📱 Activity Diagram
 
 ## 👋 Wireflows/Schetsen
+
+### Side Scroller Schets van Justin
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_side_scroller.jpg?raw=true" width="400" alt="Side Scroller">
