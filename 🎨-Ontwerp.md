@@ -5,7 +5,7 @@
 ## 🚙 Loading State
 ### 🧨 Justin
 Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagina's oneindig worden omgeslagen.
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/preloader_justin.jpg?raw=true" width="600" alt="Preloader van Justin">
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/preloader_justin.jpg?raw=true" width="500" alt="Preloader van Justin">
 
 ## ☕️ Empty State
 
