@@ -10,6 +10,7 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/preloader_justin.jpg?raw=true" width="500" alt="Preloader van Justin">
 
 ### ☕️ Empty State van Justin
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/empty-state-justin.jpg?raw=true" width="500" alt="Empty state van Justin">
 
 ### 🎃 Error en Loading state van Daan
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/ui-states-daan.jpg?raw=true" width="500" alt="Error en Loading state van Daan">
@@ -19,4 +20,7 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 ## 👋 Wireflows/Schetsen
 
 ### Side Scroller Schets van Justin
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_side_scroller.jpg?raw=true" width="400" alt="Side Scroller">
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_side_scroller.jpg?raw=true" width="400" alt="Side Scroller van Justin">
+
+### Fullscreen navigation schets van Justin
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_justin_fullscreen_navigation.jpg?raw=true" width="400" alt="Fullscreen Navigation schets van Justin"
