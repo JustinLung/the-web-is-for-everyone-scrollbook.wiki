@@ -7,5 +7,5 @@
 
 ## 🐙 User Stories
 - Als gebruiker, wil ik dat de website responsive is, zodat ik de applicatie op verschillende apparaten kan gebruiken.
-- Als gebruiker, wil ik door de applicatie navigeren, zodat ik meer informatie kan vinden die ik nodig heb.
+- Als gebruiker, wil ik door de applicatie navigeren, zodat ik het boek kan vinden die ik nodig heb.
 - Als gebruiker, wil ik een aantal fetch states zien (loading state, error state & empty state), zodat ik weet dat de API werkt.
