@@ -1,6 +1,9 @@
 **Tijdend de ontwerp fase, hebben wij een aantal wireframes/wireflows geschetst. Denk hierbij aan dat wij verschillende UI states hebben gemaakt , zoals een error state, loading state en een empty state. Ook hebben wij een activity diagram geschetst.**
 
 ## ⚠️ Error State
+### 🧨 Justin
+Het idee hierbij is, is dat als er iets verkeerd gaat (bijvoorbeeld als er iets mis is gegaan met het laden van de API), dan krijg je dit scherm te zien, waarbij er een gescheurd papiertje te zien krijgt met als tekst "content kan niet geladen worden".
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/error-state-justin.jpg?raw=true" width="500" alt="Error state van Justin">
 
 ## 🚙 Loading State
 ### 🧨 Justin
