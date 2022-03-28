@@ -4,5 +4,6 @@ Deze sprint is anders dan normaal. Wij hebben tijdens deze sprint geen briefing 
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/erd_justin.jpg?raw=true" width="400" alt="ERD van Justin">
 
 ## 🥑 ERD van Daan
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/erd_daan.png?raw=true" width="400" alt="ERD van Daan">
 
 ## 🍱 Digitalisering
