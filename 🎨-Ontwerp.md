@@ -5,7 +5,7 @@
 Het idee hierbij is, is dat als er iets verkeerd gaat (bijvoorbeeld als er iets mis is gegaan met het laden van de API), dan krijg je dit scherm te zien, waarbij er een gescheurd papiertje te zien krijgt met als tekst "content kan niet geladen worden".
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/error-state-justin.jpg?raw=true" width="500" alt="Error state van Justin">
 
-##  Loading State
+## 🎪 Loading State
 ### 🚙 Loading state van Justin
 Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagina's oneindig worden omgeslagen.
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/preloader_justin.jpg?raw=true" width="500" alt="Preloader van Justin">
@@ -14,8 +14,6 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 
 ### 🎃 Error en Loading state van Daan
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/ui-states-daan.jpg?raw=true" width="500" alt="Error en Loading state van Daan">
-
-
 
 ## 📱 Activity Diagram
 
