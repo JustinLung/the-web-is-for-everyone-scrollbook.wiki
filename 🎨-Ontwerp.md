@@ -4,7 +4,7 @@
 
 ## 🚙 Loading State
 ### 🧨 Justin
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/preloader_justin.jpg?raw=true" width="400" alt="ERD van Justin">
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/preloader_justin.jpg?raw=true" width="600" alt="Preloader van Justin">
 
 ## ☕️ Empty State
 
