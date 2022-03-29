@@ -7,7 +7,7 @@ Bij het maken van de MijnHvA API hebben wij een aantal functies gebouwd. Voor ie
 - DELETE-methode (Verwijderd een object)
 - PATCH-methode (Update een object)
 
-De API is zeer scalable en kan gebruikt worden op meerdere manieren. [📚 API Repository]()
+De API is zeer scalable en kan gebruikt worden op meerdere manieren. [📚 API Repository](https://github.com/fdnd-apis/scrollbook)
 
 ## 🚧 SSR (Server Side Rendering)
 In dit project zijn wij bezig geweest met "Server Side Rendering". SSR is de mogelijkheid om HTML-bestanden op de server om te zetten in een volledig weergegeven HTML-pagina voor de client. De webbrowser vraagt informatie op bij de server, die onmiddellijk reageert door een volledig weergegeven pagina naar de client te sturen. Dit doen wij met [Express](https://expressjs.com/), [NodeJS](https://nodejs.org/en/) en [EJS](https://ejs.co/).
