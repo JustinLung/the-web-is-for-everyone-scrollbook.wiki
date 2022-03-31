@@ -31,7 +31,7 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/schets_01_daan.jpg" width="500" alt="Drag navigation Schets van Daan">
 
 ## 🍔 Figma Prototype
-Na het schetsen, hebben wij onze prototypen uitgewerkt als Figma prototype. Daan heeft tijdens deze fase ook nog geëxperimenteerd met Three.js.
+Na het schetsen, hebben wij onze prototypen uitgewerkt als [Figma Prototype](https://www.figma.com/file/kScgbzHkozGp5ytoKCZDdw/Untitled?node-id=0%3A1). Daan heeft tijdens deze fase ook nog geëxperimenteerd met Three.js.
 
 ### 🍉 Justin
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/prototype_justin.png?raw=true" alt="Figma Prototype van Justin" width="500">
