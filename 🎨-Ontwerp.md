@@ -34,7 +34,7 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 Na het schetsen, hebben wij onze prototypen uitgewerkt als Figma prototype. Daan heeft tijdens deze fase ook nog geëxperimenteerd met Three.js.
 
 ### 🍉 Justin
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/prototype_justin.png?raw=true" alt="Figma Prototype van Justin">
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/prototype_justin.png?raw=true" alt="Figma Prototype van Justin" width="500">
 
 Na de ontwerpfase, zijn wij verder gegaan naar de [🔨 bouwfase](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/wiki/%F0%9F%94%A8-Bouwen).
 
