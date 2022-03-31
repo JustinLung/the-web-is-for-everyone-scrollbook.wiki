@@ -36,5 +36,8 @@ Na het schetsen, hebben wij onze prototypen uitgewerkt als [Figma Prototype](htt
 ### 🍉 Justin
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/prototype_justin.png?raw=true" alt="Figma Prototype van Justin" width="500">
 
+### 🥜 Daan
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/prototype_daan.png" alt="Code Prototype van Daan" width="500" />
+
 Na de ontwerpfase, zijn wij verder gegaan naar de [🔨 bouwfase](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/wiki/%F0%9F%94%A8-Bouwen).
 
