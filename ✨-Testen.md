@@ -15,3 +15,6 @@ Hieronder is de score van de detail pagina te zien. Ook was er een lagere score 
 ### 🍕 About Page
 Hieronder is de score van de about page te zien.
 ![Ligthouse Score About Page](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/lighthouse-aboutpage.png?raw=true)
+
+## 🔨 Progressive Enhancement
+Tijdens het testen van onze website, kwamen we erachter dat de homepagina niet laadt als je Javascript het niet doet. Hiervoor hebben wij nog geen oplossing voor bedacht aangezien ons interface gefocust is op three.js.
