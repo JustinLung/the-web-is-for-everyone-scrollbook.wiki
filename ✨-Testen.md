@@ -3,4 +3,4 @@
 ## 🚀 Lighthouse
 Via Lighthouse, zijn wij een aantal dingen tegen gekomen. Denk hierbij aan prestatie en SEO. Hieronder is de score van de detail pagina te zien.
 
-<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/detail-lighthouse.png?raw=true" width="500" alt="Lighthouse score detail">
+<img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/detail-lighthouse.png?raw=true" width="800" alt="Lighthouse score detail">
