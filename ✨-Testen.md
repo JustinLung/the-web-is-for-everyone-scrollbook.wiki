@@ -14,3 +14,4 @@ Hieronder is de score van de detail pagina te zien. Ook was er een lagere score 
 
 ### 🍕 About Page
 Hieronder is de score van de about page te zien.
+![Ligthouse Score About Page](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/lighthouse-aboutpage.png?raw=true)
