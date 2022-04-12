@@ -4,7 +4,8 @@
 Via Lighthouse, zijn wij een aantal dingen tegen gekomen. Denk hierbij aan prestatie en SEO. 
 
 ### 🥑 Home Page
-Hieronder is de score van de home page te zien.
+Hieronder is de score van de home page te zien. Ook was er een lagere score te zien bij de SEO, doordat er geen Meta Description Tag was toegevoegd aan de head.
+![Lighthouse Score Home Page](https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/lighthouse-homepage.png?raw=true)
 
 ### 🍔 Detail Page
 Hieronder is de score van de detail pagina te zien. Ook was er een lagere score te zien bij de SEO, doordat er geen Meta Description Tag was toegevoegd aan de head.
