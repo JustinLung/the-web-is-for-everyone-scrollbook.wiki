@@ -15,8 +15,6 @@ Het idee hierbij is, is dat het er een animatie is van een boek, waarbij de pagi
 ### 🎃 Error en Loading state van Daan
 <img src="https://github.com/JustinLung/the-web-is-for-everyone-scrollbook/blob/main/docs/ui-states-daan.jpg?raw=true" width="500" alt="Error en Loading state van Daan">
 
-## 📱 Activity Diagram
-
 ## 👋 Wireflows/Schetsen
 
 ### ⏭ Side Scroller Schets van Justin
