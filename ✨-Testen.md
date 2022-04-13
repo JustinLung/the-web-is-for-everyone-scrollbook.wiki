@@ -1,4 +1,4 @@
-**Tijdens het testen van onze applicatie, zijn we een aantal dingen tegen gekomen. Via Lighthouse en [caniuse.com](https://caniuse.com/), hebben wij onze applicatie getest en verbeterd.**
+**Tijdens het testen van onze applicatie, zijn we een aantal dingen tegen gekomen. Via Lighthouse, hebben wij onze applicatie getest en verbeterd.**
 
 ## 🚀 Lighthouse
 Via Lighthouse, zijn wij een aantal dingen tegen gekomen. Denk hierbij aan prestatie en SEO. 
